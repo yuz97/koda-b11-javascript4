@@ -6,7 +6,7 @@ for (let i = 0; i < angka; i++) {
     text = text + " ";
   }
 
-  for (let a = 1; a <= i; a++) {
+  for (let a = 0; a <= i; a++) {
     text = text + "* ";
   }
   console.log(text);

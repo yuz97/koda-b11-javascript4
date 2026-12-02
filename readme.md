@@ -10,7 +10,7 @@ TEXT@{shape : rect,label : " text = ' ' "}
 INPUT2@{shape : rect ,label : "j = 1"}
 KONDISI2@{ shape : diamond, label : "j <= angka - i"}
 TEXT2@{shape : rect, label : "text + ' ' "}
-TEXT3@{shape : rect, label : "a=1 "}
+TEXT3@{shape : rect, label : "a = 0 "}
 INCREMENT2@{shape : rect ,label : "j++"}
 TEXT4@{shape : rect ,label : "text = text+'* '"}
 INCREMENT3@{shape : rect ,label : "a++"}
