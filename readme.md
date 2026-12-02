@@ -15,7 +15,7 @@ TEXT4@{shape : rect ,label : "text = text+'* '"}
 INCREMENT3@{shape : rect ,label : "a++"}
 KONDISI3@{shape : diamond ,label: "a < = i"}
 CONSOLE@{ shape: rect, label : " console.log(text) "}
-INCREMENT4@{ shape:rect , label :"i++"}
+INCREMENT4@{ shape: rect , label : "i++"}
 END@{ shape: dbl-circ ,label:" end "}
 
 
