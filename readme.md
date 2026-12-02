@@ -6,7 +6,7 @@ flowchart TD
 
 START@{ shape: circle ,label: "start"}
 KONDISI@{shape:  diamond, label: "i < angka "}
-INPUT@{shape:  rect ,label: "angka = 5"}
+INPUT@{shape:  lean-r ,label: "angka = 5"}
 INPUT4@{shape:  rect ,label: "i = 0"}
 TEXT@{shape : rect,label : " text = ' ' "}
 INPUT2@{shape : rect ,label : "j = 1"}
@@ -17,7 +17,7 @@ INCREMENT2@{shape : rect ,label : "j++"}
 TEXT4@{shape : rect ,label : "text = text+'* '"}
 INCREMENT3@{shape : rect ,label : "a++"}
 KONDISI3@{shape : diamond ,label: "a < = i"}
-CONSOLE@{ shape: rect, label : " console.log(text) "}
+CONSOLE@{ shape: lean-r, label : " console.log(text) "}
 INCREMENT4@{ shape: rect , label : "i++"}
 END@{ shape: dbl-circ ,label:" end "}
 
@@ -49,7 +49,7 @@ INCREMENT4-->KONDISI
 ```mermaid
 flowchart TD
     START@{ shape: circle, label: "start" }
-    INPUT@{ shape: rect, label: "angka = 5" }
+    INPUT@{ shape: lean-r, label: "angka = 5" }
     INIT@{ shape: rect, label: "i = 0" }
     COND@{ shape: diam, label: "i < angka" }
     TEXT@{ shape: rect, label: "text = ''" }
@@ -59,7 +59,7 @@ flowchart TD
     TEXT2@{ shape: rect, label: "text = text + '* '" }
     TEXT3@{ shape: rect, label: "text = text + '  '" }
     INCR2@{ shape: rect, label: "a++" }
-    PRINT@{ shape: rect, label: "console.log(text)" }
+    PRINT@{ shape: lean-r, label: "console.log(text)" }
     INCR@{ shape: rect, label: "i++" }
     END@{ shape: dbl-circ, label: "end" }
 
@@ -82,6 +82,50 @@ flowchart TD
 
 ```
 
+# Checkbox
+
+```mermaid
+flowchart TD
+ START@{ shape: circle, label: "start" }
+ INPUT@{ shape: lean-r, label: "angka = 5" }
+ INIT@{ shape: rect, label: "i = 0" }
+ COND@{ shape: diam, label: "i < angka" }
+ TEXT@{ shape: rect, label: "text = ''" }
+ INIT2@{ shape: rect, label: "a = 0" }
+ COND2@{ shape: diam, label: "a < angka" }
+ IF1@{ shape: diam, label: "i == 0 || i == angka - 1 || a == 0 || a == angka - 1 || i + a == angka - 1" }
+ IF2@{ shape: diam, label: "i == 0 || i == angka + 1 || a == 0 || a == angka + 1 || i + a == angka + 1 || i == a" }
+ STAR1@{ shape: rect, label: "text = text + '* '" }
+ STAR2@{ shape: rect, label: "text = text + '* '" }
+ SPACE@{ shape: rect, label: "text = text + '  '" }
+ INCR2@{ shape: rect, label: "a++" }
+ PRINT@{ shape: lean-r, label: "console.log(text)" }
+ INCR@{ shape: rect, label: "i++" }
+ END@{ shape: dbl-circ, label: "end" }
+
+ START --> INPUT
+ INPUT --> INIT
+ INIT --> COND
+ COND -- TRUE --> TEXT
+ TEXT --> INIT2
+ INIT2 --> COND2
+ COND2 -- TRUE --> IF1
+ IF1 -- TRUE --> STAR1
+ IF1 -- FALSE --> IF2
+ IF2 -- TRUE --> STAR2
+ IF2 -- FALSE --> SPACE
+ STAR1 --> INCR2
+ STAR2 --> INCR2
+ SPACE --> INCR2
+ INCR2 --> COND2
+ COND2 -- FALSE --> PRINT
+ PRINT --> INCR
+ INCR --> COND
+ COND -- FALSE --> END
+
+
+```
+
 # Segitiga Terbalik
 
 ```mermaid
@@ -89,7 +133,7 @@ flowchart TD
 
     START@{ shape : circle ,label : "start"}
     INITIAL@{ shape : rect, label : " i = angka  -1" }
-    INPUT@{ shape : rect, label : "angka = 5" }
+    INPUT@{ shape : lean-r, label : "angka = 5" }
     COND@{shape : diam,label : "i >= 0"}
     TEXT@{shape:rect ,label : "text = ' ' "}
     DECR@{shape: rect ,label : "i--"}
@@ -101,7 +145,7 @@ flowchart TD
     COND3@{ shape: diam, label : "a <= i"  }
     INCR2@{shape: rect ,label : "a++"}
     TEXT3@{shape: rect ,label : "text = text+'* ' "}
-    TEXT4@{shape: rect ,label : "console.log(text)"}
+    TEXT4@{shape: lean-r ,label : "console.log(text)"}
     END@{ shape : dbl-circ ,label : "end"}
 
     START --> INPUT

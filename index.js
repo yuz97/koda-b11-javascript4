@@ -47,7 +47,8 @@ for (let i = 0; i < angka; i++) {
       i == angka + 1 ||
       a == 0 ||
       a == angka + 1 ||
-      i + a == angka + 1
+      i + a == angka + 1 ||
+      i == a
     ) {
       text = text + "* ";
     } else {
