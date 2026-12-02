@@ -1,13 +1,13 @@
 let angka = 5;
 
 //segitiga sama kaki
-for (let i = 0; i < angka; i++) {
+for (let i = 0; i <= angka; i++) {
   let text = "";
   for (let j = 1; j <= angka - i; j++) {
     text = text + " ";
   }
 
-  for (let a = 0; a <= i; a++) {
+  for (let a = 0; a < i; a++) {
     text = text + "* ";
   }
   console.log(text);
@@ -61,14 +61,26 @@ for (let i = 0; i < angka; i++) {
 console.log("========================================================");
 
 // segitiga siku2 terbalik
-for (let i = angka - 1; i >= 0; i--) {
-  let text = "";
+// for (let i = angka - 1; i >= 0; i--) {
+//   let text = "";
 
+//   for (let j = 1; j <= angka - i; j++) {
+//     text = text + " ";
+//   }
+
+//   for (let a = 0; a <= i; a++) {
+//     text = text + "* ";
+//   }
+//   console.log(text);
+// }
+
+for (let i = angka; i > 0; i--) {
+  let text = "";
   for (let j = 1; j <= angka - i; j++) {
     text = text + " ";
   }
 
-  for (let a = 0; a <= i; a++) {
+  for (let a = 0; a < i; a++) {
     text = text + "* ";
   }
   console.log(text);

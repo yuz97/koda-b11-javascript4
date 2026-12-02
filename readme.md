@@ -128,9 +128,9 @@ flowchart TD
 flowchart TD
 
     START@{ shape : circle ,label : "start"}
-    INITIAL@{ shape : rect, label : " i = angka  -1" }
+    INITIAL@{ shape : rect, label : " i = angka" }
     INPUT@{ shape : lean-r, label : "angka = 5" }
-    COND@{shape : diam,label : "i >= 0"}
+    COND@{shape : diam,label : "i > 0"}
     TEXT@{shape:rect ,label : "text = ' ' "}
     DECR@{shape: rect ,label : "i--"}
     INPUT2@{ shape : rect, label : "j = 1" }
@@ -138,7 +138,7 @@ flowchart TD
     INCR@{shape: rect ,label : "j++"}
     TEXT2@{shape:rect ,label : "text = text+'  ' "}
     INPUT3@{ shape : rect, label : "a = 0 " }
-    COND3@{ shape: diam, label : "a <= i"  }
+    COND3@{ shape: diam, label : "a < i"  }
     INCR2@{shape: rect ,label : "a++"}
     TEXT3@{shape: rect ,label : "text = text+'* ' "}
     TEXT4@{shape: lean-r ,label : "console.log(text)"}
