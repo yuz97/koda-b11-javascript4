@@ -3,7 +3,6 @@
 ```mermaid
 flowchart TD
 
-
 START@{ shape: circle ,label: "start"}
 KONDISI@{shape:  diamond, label: "i < angka "}
 INPUT@{shape:  lean-r ,label: "angka = 5"}
@@ -20,8 +19,6 @@ KONDISI3@{shape : diamond ,label: "a < = i"}
 CONSOLE@{ shape: lean-r, label : " console.log(text) "}
 INCREMENT4@{ shape: rect , label : "i++"}
 END@{ shape: dbl-circ ,label:" end "}
-
-
 
 START-->INPUT
 INPUT-->INPUT4
@@ -41,7 +38,6 @@ INCREMENT3-->KONDISI3
 KONDISI3--FALSE-->CONSOLE
 CONSOLE-->INCREMENT4
 INCREMENT4-->KONDISI
-
 ```
 
 # Persegi

@@ -15,7 +15,7 @@ for (let i = 0; i < angka; i++) {
 
 console.log("========================================================");
 
-//persegi
+// persegi
 for (let i = 0; i < angka; i++) {
   let text = "";
   for (let a = 0; a < angka; a++) {
@@ -60,7 +60,7 @@ for (let i = 0; i < angka; i++) {
 
 console.log("========================================================");
 
-//segitiga siku2 terbalik
+// segitiga siku2 terbalik
 for (let i = angka - 1; i >= 0; i--) {
   let text = "";
 
