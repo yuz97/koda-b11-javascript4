@@ -2,9 +2,10 @@
 flowchart TD
 
 
-START@{ shape: circle ,label:" start "}
-INPUT@{shape:  rect ,label: "angka"}
-KONDISI@{shape:  diamond, label: "i < angka"}
+START@{ shape: circle ,label: "start"}
+KONDISI@{shape:  diamond, label: "i < angka "}
+INPUT@{shape:  rect ,label: "angka = 5"}
+INPUT4@{shape:  rect ,label: "i = 0"}
 TEXT@{shape : rect,label : " text = ' ' "}
 INPUT2@{shape : rect ,label : "j = 1"}
 KONDISI2@{ shape : diamond, label : "j <= angka - i"}
@@ -21,7 +22,8 @@ END@{ shape: dbl-circ ,label:" end "}
 
 
 START-->INPUT
-INPUT-->KONDISI
+INPUT-->INPUT4
+INPUT4-->KONDISI
 KONDISI --TRUE-->TEXT
 KONDISI --FALSE-->END
 TEXT--->INPUT2
