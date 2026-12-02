@@ -1,3 +1,5 @@
+# Segitiga sama kaki
+
 ```mermaid
 flowchart TD
 
@@ -39,5 +41,86 @@ INCREMENT3-->KONDISI3
 KONDISI3--FALSE-->CONSOLE
 CONSOLE-->INCREMENT4
 INCREMENT4-->KONDISI
+
+```
+
+# Persegi
+
+```mermaid
+flowchart TD
+    START@{ shape: circle, label: "start" }
+    INPUT@{ shape: rect, label: "angka = 5" }
+    INIT@{ shape: rect, label: "i = 0" }
+    COND@{ shape: diam, label: "i < angka" }
+    TEXT@{ shape: rect, label: "text = ''" }
+    INIT2@{ shape: rect, label: "a = 0" }
+    COND2@{ shape: diam, label: "a < angka" }
+    IF_COND@{ shape: diam, label: "i == 0 || i == angka - 1 || a == 0 || a == angka - 1" }
+    TEXT2@{ shape: rect, label: "text = text + '* '" }
+    TEXT3@{ shape: rect, label: "text = text + '  '" }
+    INCR2@{ shape: rect, label: "a++" }
+    PRINT@{ shape: rect, label: "console.log(text)" }
+    INCR@{ shape: rect, label: "i++" }
+    END@{ shape: dbl-circ, label: "end" }
+
+    START --> INPUT
+    INPUT --> INIT
+    INIT --> COND
+    COND -- TRUE --> TEXT
+    TEXT --> INIT2
+    INIT2 --> COND2
+    COND2 -- TRUE --> IF_COND
+    IF_COND -- TRUE --> TEXT2
+    IF_COND -- FALSE --> TEXT3
+    TEXT2 --> INCR2
+    TEXT3 --> INCR2
+    INCR2 --> COND2
+    COND2 -- FALSE --> PRINT
+    PRINT --> INCR
+    INCR --> COND
+    COND -- FALSE --> END
+
+```
+
+# Segitiga Terbalik
+
+```mermaid
+flowchart TD
+
+    START@{ shape : circle ,label : "start"}
+    INITIAL@{ shape : rect, label : " i = angka  -1" }
+    INPUT@{ shape : rect, label : "angka = 5" }
+    COND@{shape : diam,label : "i >= 0"}
+    TEXT@{shape:rect ,label : "text = ' ' "}
+    DECR@{shape: rect ,label : "i--"}
+    INPUT2@{ shape : rect, label : "j = 1" }
+    COND2@{ shape : diam, label : "j <= angka -1" }
+    INCR@{shape: rect ,label : "j++"}
+    TEXT2@{shape:rect ,label : "text = text+'  ' "}
+    INPUT3@{ shape : rect, label : "a = 0 " }
+    COND3@{ shape: diam, label : "a <= i"  }
+    INCR2@{shape: rect ,label : "a++"}
+    TEXT3@{shape: rect ,label : "text = text+'* ' "}
+    TEXT4@{shape: rect ,label : "console.log(text)"}
+    END@{ shape : dbl-circ ,label : "end"}
+
+    START --> INPUT
+    INPUT --> INITIAL
+    INITIAL --> COND
+    COND -- TRUE --> TEXT
+    TEXT --> INPUT2
+    INPUT2 --> COND2
+    COND2 -- TRUE --> TEXT2
+    TEXT2 --> INCR
+    INCR --> COND2
+    COND2 -- FALSE --> INPUT3
+    INPUT3 --> COND3
+    COND3 -- TRUE --> TEXT3
+    TEXT3 --> INCR2
+    INCR2 --> COND3
+    COND3 -- FALSE --> TEXT4
+    TEXT4 --> DECR
+    DECR --> COND
+    COND -- FALSE --> END
 
 ```
