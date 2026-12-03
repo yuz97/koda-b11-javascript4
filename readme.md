@@ -53,7 +53,7 @@ flowchart TD
     COND2@{ shape: diam, label: "a < angka" }
     IF_COND@{ shape: diam, label: "i == 0 || i == angka - 1 || a == 0 || a == angka - 1" }
     TEXT2@{ shape: rect, label: "text = text + '* '" }
-    TEXT3@{ shape: rect, label: "text = text + '  '" }
+    TEXT3@{ shape: rect, label: "text = text + '   '" }
     INCR2@{ shape: rect, label: "a++" }
     PRINT@{ shape: lean-r, label: "console.log(text)" }
     INCR@{ shape: rect, label: "i++" }
