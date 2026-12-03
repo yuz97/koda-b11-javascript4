@@ -64,7 +64,7 @@ console.log("========================================================");
 // for (let i = angka - 1; i >= 0; i--) {
 //   let text = "";
 
-//   for (let j = 1; j <= angka - i; j++) {
+//   for (let j = 1; j <= angka; j++) {
 //     text = text + " ";
 //   }
 
@@ -76,8 +76,8 @@ console.log("========================================================");
 
 for (let i = angka; i > 0; i--) {
   let text = "";
-  for (let j = 1; j < angka + 1 - i; j++) {
-    text = text + " ";
+  for (let j = 1; j <= angka; j++) {
+    text = text + "";
   }
 
   for (let a = 0; a < i; a++) {
