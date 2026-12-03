@@ -6,7 +6,7 @@ flowchart TD
 START@{ shape: circle ,label: "start"}
 KONDISI@{shape:  diamond, label: "i < angka "}
 INPUT@{shape:  lean-r ,label: "angka = 5"}
-INPUT4@{shape:  rect ,label: "i = 0"}
+INPUT4@{shape:  lean-r ,label: "i = 0"}
 TEXT@{shape : rect,label : " text = ' ' "}
 INPUT2@{shape : lean-r ,label : "j = 1"}
 KONDISI2@{ shape : diamond, label : "j <= angka - i"}
@@ -84,7 +84,7 @@ flowchart TD
 flowchart TD
  START@{ shape: circle, label: "start" }
  INPUT@{ shape: lean-r, label: "angka = 5" }
- INIT@{ shape: rect, label: "i = 0" }
+ INIT@{ shape: lean-r, label: "i = 0" }
  COND@{ shape: diam, label: "i < angka" }
  TEXT@{ shape: rect, label: "text = ''" }
  INIT2@{ shape: lean-r, label: "a = 0" }
@@ -128,7 +128,7 @@ flowchart TD
 flowchart TD
 
     START@{ shape : circle ,label : "start"}
-    INITIAL@{ shape : rect, label : " i = angka" }
+    INITIAL@{ shape : lean-r, label : " i = angka" }
     INPUT@{ shape : lean-r, label : "angka = 5" }
     COND@{shape : diam,label : "i > 0"}
     TEXT@{shape:rect ,label : "text = ' ' "}
