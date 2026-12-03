@@ -8,10 +8,10 @@ KONDISI@{shape:  diamond, label: "i < angka "}
 INPUT@{shape:  lean-r ,label: "angka = 5"}
 INPUT4@{shape:  rect ,label: "i = 0"}
 TEXT@{shape : rect,label : " text = ' ' "}
-INPUT2@{shape : rect ,label : "j = 1"}
+INPUT2@{shape : lean-r ,label : "j = 1"}
 KONDISI2@{ shape : diamond, label : "j <= angka - i"}
 TEXT2@{shape : rect, label : "text + ' ' "}
-TEXT3@{shape : rect, label : "a = 0 "}
+TEXT3@{shape : lean-r, label : "a = 0 "}
 INCREMENT2@{shape : rect ,label : "j++"}
 TEXT4@{shape : rect ,label : "text = text+'* '"}
 INCREMENT3@{shape : rect ,label : "a++"}
@@ -46,10 +46,10 @@ INCREMENT4-->KONDISI
 flowchart TD
     START@{ shape: circle, label: "start" }
     INPUT@{ shape: lean-r, label: "angka = 5" }
-    INIT@{ shape: rect, label: "i = 0" }
+    INIT@{ shape: lean-r, label: "i = 0" }
     COND@{ shape: diam, label: "i < angka" }
     TEXT@{ shape: rect, label: "text = ''" }
-    INIT2@{ shape: rect, label: "a = 0" }
+    INIT2@{ shape: lean-r, label: "a = 0" }
     COND2@{ shape: diam, label: "a < angka" }
     IF_COND@{ shape: diam, label: "i == 0 || i == angka - 1 || a == 0 || a == angka - 1" }
     TEXT2@{ shape: rect, label: "text = text + '* '" }
@@ -87,7 +87,7 @@ flowchart TD
  INIT@{ shape: rect, label: "i = 0" }
  COND@{ shape: diam, label: "i < angka" }
  TEXT@{ shape: rect, label: "text = ''" }
- INIT2@{ shape: rect, label: "a = 0" }
+ INIT2@{ shape: lean-r, label: "a = 0" }
  COND2@{ shape: diam, label: "a < angka" }
  IF1@{ shape: diam, label: "i == 0 || i == angka - 1 || a == 0 || a == angka - 1 || i + a == angka - 1" }
  IF2@{ shape: diam, label: "i == 0 || i == angka + 1 || a == 0 || a == angka + 1 || i + a == angka + 1 || i == a" }
@@ -133,11 +133,11 @@ flowchart TD
     COND@{shape : diam,label : "i > 0"}
     TEXT@{shape:rect ,label : "text = ' ' "}
     DECR@{shape: rect ,label : "i--"}
-    INPUT2@{ shape : rect, label : "j = 0" }
+    INPUT2@{ shape : lean-r, label : "j = 0" }
     COND2@{ shape : diam, label : "j  < angka" }
     INCR@{shape: rect ,label : "j++"}
     TEXT2@{shape:rect ,label : "text = text+'' "}
-    INPUT3@{ shape : rect, label : "a = 0 " }
+    INPUT3@{ shape : lean-r, label : "a = 0 " }
     COND3@{ shape: diam, label : "a < i"  }
     INCR2@{shape: rect ,label : "a++"}
     TEXT3@{shape: rect ,label : "text = text+'* ' "}
