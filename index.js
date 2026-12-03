@@ -61,27 +61,27 @@ for (let i = 0; i < angka; i++) {
 console.log("========================================================");
 
 // segitiga siku2 terbalik
-for (let i = angka - 1; i >= 0; i--) {
-  let text = "";
-
-  for (let j = 1; j <= angka; j++) {
-    text = text + "";
-  }
-
-  for (let a = 0; a <= i; a++) {
-    text = text + "* ";
-  }
-  console.log(text);
-}
-
-// for (let i = angka; i > 0; i--) {
+// for (let i = angka - 1; i >= 0; i--) {
 //   let text = "";
-//   for (let j = 0; j < angka; j++) {
+
+//   for (let j = 1; j <= angka; j++) {
 //     text = text + "";
 //   }
 
-//   for (let a = 0; a < i; a++) {
+//   for (let a = 0; a <= i; a++) {
 //     text = text + "* ";
 //   }
 //   console.log(text);
 // }
+
+for (let i = angka; i > 0; i--) {
+  let text = "";
+  for (let j = 0; j < angka; j++) {
+    text = text + "";
+  }
+
+  for (let a = 0; a < i; a++) {
+    text = text + "* ";
+  }
+  console.log(text);
+}
