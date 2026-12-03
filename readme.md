@@ -133,10 +133,10 @@ flowchart TD
     COND@{shape : diam,label : "i > 0"}
     TEXT@{shape:rect ,label : "text = ' ' "}
     DECR@{shape: rect ,label : "i--"}
-    INPUT2@{ shape : rect, label : "j = 1" }
+    INPUT2@{ shape : rect, label : "j = 0" }
     COND2@{ shape : diam, label : "j  < angka" }
     INCR@{shape: rect ,label : "j++"}
-    TEXT2@{shape:rect ,label : "text = text+'  ' "}
+    TEXT2@{shape:rect ,label : "text = text+'' "}
     INPUT3@{ shape : rect, label : "a = 0 " }
     COND3@{ shape: diam, label : "a < i"  }
     INCR2@{shape: rect ,label : "a++"}
